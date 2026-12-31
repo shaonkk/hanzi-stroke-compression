@@ -1,0 +1,5 @@
+// hzip.rc — Win32 资源（程序图标 + .hzip 文件类型图标）
+// 1 号图标：程序图标（圆角方形，白底灰 h）
+// 2 号图标：.hzip 文件图标（黄金分割长方形，白底灰 h）
+1 ICON "hzip.ico"
+2 ICON "hzip_file.ico"

@@ -1,0 +1,5 @@
+C:/Users/think/DSH/build/CMakeFiles/hzip.dir
+C:/Users/think/DSH/build/CMakeFiles/edit_cache.dir
+C:/Users/think/DSH/build/CMakeFiles/rebuild_cache.dir
+C:/Users/think/DSH/build/CMakeFiles/hzip_autogen_timestamp_deps.dir
+C:/Users/think/DSH/build/CMakeFiles/hzip_autogen.dir

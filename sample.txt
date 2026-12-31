@@ -1,0 +1,21 @@
+汉字笔画结构压缩工具 测试样例
+Hanzi stroke-structure compression demo (mixed Chinese & English).
+
+《静夜思》李白
+床前明月光，疑是地上霜。
+举头望明月，低头思故乡。
+
+The quick brown fox jumps over the lazy dog.
+0123456789 .,;:!?()-+=@#$%^&*
+
+数据结构与算法 Data Structures & Algorithms：
+二叉树 Binary Tree、哈希表 Hash Table、Huffman 编码、位流 Bitstream。
+
+简体中文常用汉字测试：一二三四五六七八九十百千万亿。
+标点符号测试：，。！？；：""''（）《》【】、—…
+
+emoji 与其它 Unicode：😀🚀🎉 中文 mixed with English 123。
+
+换行与空白测试：
+
+\t制表符 tab 与   多个空格 结束。

@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Users/think/DSH/build",
+  "command": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/think/DSH/build/hzip_autogen/include -isystem D:/qt/6.11.2/mingw_64/include/QtWidgets -isystem D:/qt/6.11.2/mingw_64/include -isystem D:/qt/6.11.2/mingw_64/include/QtCore -isystem D:/qt/6.11.2/mingw_64/mkspecs/win32-g++ -isystem D:/qt/6.11.2/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\hzip.dir\\hzip_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\think\\DSH\\build\\hzip_autogen\\mocs_compilation.cpp",
+  "file": "C:\\Users\\think\\DSH\\build\\hzip_autogen\\mocs_compilation.cpp",
+  "output": "CMakeFiles\\hzip.dir\\hzip_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/think/DSH/build",
+  "command": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/think/DSH/build/hzip_autogen/include -isystem D:/qt/6.11.2/mingw_64/include/QtWidgets -isystem D:/qt/6.11.2/mingw_64/include -isystem D:/qt/6.11.2/mingw_64/include/QtCore -isystem D:/qt/6.11.2/mingw_64/mkspecs/win32-g++ -isystem D:/qt/6.11.2/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\hzip.dir\\src\\main.cpp.obj -c C:\\Users\\think\\DSH\\src\\main.cpp",
+  "file": "C:\\Users\\think\\DSH\\src\\main.cpp",
+  "output": "CMakeFiles\\hzip.dir\\src\\main.cpp.obj"
+},
+{
+  "directory": "C:/Users/think/DSH/build",
+  "command": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/think/DSH/build/hzip_autogen/include -isystem D:/qt/6.11.2/mingw_64/include/QtWidgets -isystem D:/qt/6.11.2/mingw_64/include -isystem D:/qt/6.11.2/mingw_64/include/QtCore -isystem D:/qt/6.11.2/mingw_64/mkspecs/win32-g++ -isystem D:/qt/6.11.2/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\hzip.dir\\src\\mainwindow.cpp.obj -c C:\\Users\\think\\DSH\\src\\mainwindow.cpp",
+  "file": "C:\\Users\\think\\DSH\\src\\mainwindow.cpp",
+  "output": "CMakeFiles\\hzip.dir\\src\\mainwindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/think/DSH/build",
+  "command": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/think/DSH/build/hzip_autogen/include -isystem D:/qt/6.11.2/mingw_64/include/QtWidgets -isystem D:/qt/6.11.2/mingw_64/include -isystem D:/qt/6.11.2/mingw_64/include/QtCore -isystem D:/qt/6.11.2/mingw_64/mkspecs/win32-g++ -isystem D:/qt/6.11.2/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\hzip.dir\\src\\compressor.cpp.obj -c C:\\Users\\think\\DSH\\src\\compressor.cpp",
+  "file": "C:\\Users\\think\\DSH\\src\\compressor.cpp",
+  "output": "CMakeFiles\\hzip.dir\\src\\compressor.cpp.obj"
+},
+{
+  "directory": "C:/Users/think/DSH/build",
+  "command": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/think/DSH/build/hzip_autogen/include -isystem D:/qt/6.11.2/mingw_64/include/QtWidgets -isystem D:/qt/6.11.2/mingw_64/include -isystem D:/qt/6.11.2/mingw_64/include/QtCore -isystem D:/qt/6.11.2/mingw_64/mkspecs/win32-g++ -isystem D:/qt/6.11.2/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\hzip.dir\\src\\huffman.cpp.obj -c C:\\Users\\think\\DSH\\src\\huffman.cpp",
+  "file": "C:\\Users\\think\\DSH\\src\\huffman.cpp",
+  "output": "CMakeFiles\\hzip.dir\\src\\huffman.cpp.obj"
+},
+{
+  "directory": "C:/Users/think/DSH/build",
+  "command": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/think/DSH/build/hzip_autogen/include -isystem D:/qt/6.11.2/mingw_64/include/QtWidgets -isystem D:/qt/6.11.2/mingw_64/include -isystem D:/qt/6.11.2/mingw_64/include/QtCore -isystem D:/qt/6.11.2/mingw_64/mkspecs/win32-g++ -isystem D:/qt/6.11.2/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\hzip.dir\\src\\bitstream.cpp.obj -c C:\\Users\\think\\DSH\\src\\bitstream.cpp",
+  "file": "C:\\Users\\think\\DSH\\src\\bitstream.cpp",
+  "output": "CMakeFiles\\hzip.dir\\src\\bitstream.cpp.obj"
+},
+{
+  "directory": "C:/Users/think/DSH/build",
+  "command": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/think/DSH/build/hzip_autogen/include -isystem D:/qt/6.11.2/mingw_64/include/QtWidgets -isystem D:/qt/6.11.2/mingw_64/include -isystem D:/qt/6.11.2/mingw_64/include/QtCore -isystem D:/qt/6.11.2/mingw_64/mkspecs/win32-g++ -isystem D:/qt/6.11.2/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\hzip.dir\\src\\stroke_table.cpp.obj -c C:\\Users\\think\\DSH\\src\\stroke_table.cpp",
+  "file": "C:\\Users\\think\\DSH\\src\\stroke_table.cpp",
+  "output": "CMakeFiles\\hzip.dir\\src\\stroke_table.cpp.obj"
+}
+]
